@@ -1,1 +1,57 @@
-{"envois": []}
+{
+ "envois": [
+  {
+   "date": "2026-11-30",
+   "titre": "Pedro Sánchez quitte le pouvoir après la victoire de la droite et de l'extrême droite en Espagne",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
+    "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-pedro-sanchez-a-fini-par-sous-estimer-l-impact-moral-et-politique-d-une-certaine-maniere-d-exercer-le-pouvoir_6816677_3232.html",
+    "https://www.courrierinternational.com/article/elections-en-espagne-la-presse-conservatrice-jubile-apres-le-chatiment-brutal-inflige-a-pedro-sanchez_291445"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Arrestation au Liban de Bassam al-Hassan, ancien responsable des armes chimiques syriennes",
+   "urls": [
+    "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Anthropic suspend l'entraînement de son prochain modèle d'IA et réclame des lois strictes",
+   "urls": [
+    "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Javokhir Sindarov prend deux points d'avance au championnat du monde d'échecs face à Gukesh",
+   "urls": [
+    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+    "https://lichess.org/@/Lichess/blog/wcc-2026-round-5-sindarov-pounces-on-gukeshs-endgame-mistake-for-the-first-win/BScCKCpB"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Découverte d'un organelle inédit en forme de boule de dragon chez un mollusque abyssal",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Nicolas Sarkozy condamné en appel",
+   "urls": [
+    "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Amélioration graphique pour No Man's Sky sur PS5",
+   "urls": [
+    "https://www.numerama.com/pop-culture/2387787-no-mans-sky-va-devenir-beaucoup-plus-beau-sur-ps5-grace-a-une-nouvelle-technologie-de-sony.html"
+   ]
+  }
+ ]
+}
