@@ -1,0 +1,43 @@
+# Flux RSS lus chaque matin.
+# Format : rubrique | nom affiché | adresse du flux
+# Rubriques : monde, interets, horsbulle
+# Ajoute, retire ou commente (avec #) une ligne pour changer tes sources.
+# Un flux qui ne répond pas est simplement ignoré ce jour-là.
+
+# --- Monde : géopolitique, économie, science ---
+monde | Le Monde | https://www.lemonde.fr/rss/une.xml
+monde | Le Monde International | https://www.lemonde.fr/international/rss_full.xml
+monde | Le Monde Économie | https://www.lemonde.fr/economie/rss_full.xml
+monde | franceinfo | https://www.francetvinfo.fr/titres.rss
+monde | RFI | https://www.rfi.fr/fr/rss
+monde | BBC World | https://feeds.bbci.co.uk/news/world/rss.xml
+monde | The Guardian World | https://www.theguardian.com/world/rss
+monde | Courrier international | https://www.courrierinternational.com/feed/all/rss.xml
+
+# --- Tes centres d'intérêt ---
+interets | Numerama | https://www.numerama.com/feed/
+interets | The Verge | https://www.theverge.com/rss/index.xml
+interets | Ars Technica | https://feeds.arstechnica.com/arstechnica/index
+interets | MIT Technology Review | https://www.technologyreview.com/feed/
+interets | Hacker News (+200 points) | https://hnrss.org/frontpage?points=200
+interets | Simon Willison (IA) | https://simonwillison.net/atom/everything/
+interets | OpenAI News | https://openai.com/news/rss.xml
+interets | Google AI Blog | https://blog.google/technology/ai/rss/
+interets | Hugging Face Blog | https://huggingface.co/blog/feed.xml
+interets | Game Developer | https://www.gamedeveloper.com/rss.xml
+interets | Chess.com News | https://www.chess.com/rss/news
+interets | Lichess Blog | https://lichess.org/blog.atom
+interets | Stronger by Science | https://www.strongerbyscience.com/feed/
+interets | Climbing | https://www.climbing.com/feed/
+interets | Pinkbike (VTT) | https://www.pinkbike.com/pinkbike_xml_feed.php
+interets | Oscar Liang (FPV) | https://oscarliang.com/feed/
+interets | ScienceDaily Cerveau | https://www.sciencedaily.com/rss/mind_brain.xml
+interets | Le Monde Pixels | https://www.lemonde.fr/pixels/rss_full.xml
+
+# --- Hors-bulle : de quoi sortir de tes sujets habituels ---
+horsbulle | Quanta Magazine | https://www.quantamagazine.org/feed/
+horsbulle | Aeon | https://aeon.co/feed.rss
+horsbulle | Le Monde Sciences | https://www.lemonde.fr/sciences/rss_full.xml
+horsbulle | Le Monde Culture | https://www.lemonde.fr/culture/rss_full.xml
+horsbulle | ScienceDaily | https://www.sciencedaily.com/rss/top/science.xml
+horsbulle | The Conversation France | https://theconversation.com/fr/articles.atom

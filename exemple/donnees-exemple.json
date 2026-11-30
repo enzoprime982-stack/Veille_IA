@@ -1,0 +1,98 @@
+{
+ "fil": "Rapport d'exemple : les sujets ci-dessous sont fictifs et servent seulement à montrer la mise en page. Le vrai rapport contiendra ici deux ou trois phrases qui relient les actualités du jour entre elles.",
+ "nb_articles_lus": 214,
+ "sujets": [
+  {
+   "rubrique": "monde", "theme": "Commerce",
+   "titre": "Une grève bloque le premier port de conteneurs d'Asie du Sud-Est",
+   "flash": "Depuis trois jours, 40 000 dockers ont cessé le travail. Des centaines de navires attendent au large et les délais de livraison vers l'Europe s'allongent déjà.",
+   "synthese": "Les dockers réclament une hausse de salaire de 12 % et des garanties face à l'automatisation des terminaux. La direction du port propose 5 % et refuse de geler les projets de grues pilotées à distance.\n\nLe blocage compte parce que ce port traite près d'un conteneur sur dix entre l'Asie et l'Europe. Chaque jour d'arrêt décale des milliers de livraisons, de l'électronique aux pièces automobiles. Les armateurs déroutent déjà certains navires vers des ports voisins, plus petits et vite saturés.\n\nCe qui est nouveau, c'est l'enjeu de l'automatisation : pour la première fois, un syndicat de cette taille en fait la condition principale de la reprise. Les autres grands ports de la région suivent la négociation de près.",
+   "pour_toi": "Si tu attends une commande venue d'Asie, électronique ou matériel FPV par exemple, compte une à trois semaines de retard. À plus long terme, ce conflit montre comment l'automatisation se négocie concrètement, métier par métier.",
+   "verdict": "Utile à suivre : l'issue servira de modèle aux autres ports qui s'automatisent.",
+   "contexte": "Le port a lancé en 2023 un plan pour automatiser la moitié de ses terminaux d'ici 2030. Les syndicats avaient accepté une première phase en échange de reconversions, puis dénoncé des suppressions de postes plus rapides que prévu. Les négociations salariales annuelles ont échoué la semaine dernière, ce qui a déclenché l'arrêt de travail.",
+   "acteurs": [
+    {"nom": "Le syndicat des dockers", "qui": "Représente la grande majorité des 40 000 dockers. Il a déjà mené une grève courte en 2021 et a intérêt à montrer sa force avant la prochaine phase d'automatisation."},
+    {"nom": "L'autorité portuaire", "qui": "Entreprise publique qui gère le port. Elle met en avant la compétitivité face aux ports voisins, mais ses chiffres sur les créations d'emplois ne sont pas vérifiés de façon indépendante."}
+   ],
+   "notions": [
+    {"terme": "Terminal automatisé", "definition": "Zone du port où les grues et les véhicules qui déplacent les conteneurs sont pilotés à distance ou par logiciel.", "analogie": "C'est comme un entrepôt Amazon, mais à l'échelle de boîtes de 30 tonnes : les machines font le trajet, les humains surveillent depuis une salle de contrôle.", "exemple": "Rotterdam fonctionne déjà en grande partie ainsi depuis les années 2010."}
+   ],
+   "ce_qui_change": "Le fait établi : le port tourne au ralenti et les files d'attente de navires s'allongent. Les estimations de pertes, environ 200 millions par jour, viennent de l'autorité portuaire elle-même, qui a intérêt à dramatiser pour mettre la pression sur les grévistes.",
+   "implications": "À court terme, des retards et une hausse probable des tarifs de fret. À moyen terme, un accord qui encadre le rythme de l'automatisation pourrait être copié dans d'autres ports, en Asie comme en Europe.",
+   "limites": "Les sources ne donnent pas le point de vue des armateurs, ni le nombre exact de postes déjà supprimés. Les chiffres de pertes ne sont pas indépendants.",
+   "fiabilite": "solide", "fiabilite_raison": "Les faits principaux sont rapportés par deux agences de presse, mais les chiffres économiques viennent d'une seule partie.",
+   "sources": [{"nom": "Source d'exemple", "url": "https://example.org/port"}, {"nom": "Autre source d'exemple", "url": "https://example.org/port-2"}]
+  },
+  {
+   "rubrique": "monde", "theme": "Économie",
+   "titre": "La banque centrale européenne laisse ses taux inchangés",
+   "flash": "La BCE garde son taux directeur au même niveau pour la troisième réunion d'affilée. Elle juge l'inflation sous contrôle mais la croissance trop faible pour baisser davantage.",
+   "synthese": "La Banque centrale européenne a choisi de ne rien changer. L'inflation dans la zone euro tourne autour de l'objectif de 2 %, ce qui lui permettrait de baisser ses taux, mais plusieurs membres du conseil craignent une reprise des prix de l'énergie.\n\nPour les ménages et les entreprises, cela signifie que le coût des crédits immobiliers et des prêts aux entreprises devrait rester stable dans les prochains mois. La présidente de la BCE a refusé de s'engager sur la suite.",
+   "pour_toi": "Si tu as un projet de crédit ou d'épargne, les taux ne devraient pas bouger beaucoup d'ici le printemps. Rien ne presse dans un sens ou dans l'autre.",
+   "verdict": "À connaître, sans plus : c'est une décision attendue, sans surprise.",
+   "contexte": "Après la forte inflation de 2022 et 2023, la BCE avait monté ses taux très vite, puis les avait redescendus progressivement à partir de 2024.",
+   "acteurs": [{"nom": "Banque centrale européenne (BCE)", "qui": "L'institution qui fixe le prix de l'argent pour les pays de la zone euro. Sa mission principale est de garder l'inflation proche de 2 %."}],
+   "notions": [{"terme": "Taux directeur", "definition": "Le taux auquel la BCE prête aux banques. Il influence tous les autres taux d'intérêt.", "analogie": "C'est comme le prix de gros de l'argent : quand il monte, toutes les banques revendent plus cher à leurs clients.", "exemple": "Un taux directeur plus haut rend un crédit immobilier plus coûteux quelques semaines plus tard."}],
+   "ce_qui_change": "Concrètement, rien ne change aujourd'hui. Le seul élément nouveau est le ton : la BCE se dit moins sûre de pouvoir baisser ses taux au printemps.",
+   "implications": "Les marchés, qui pariaient sur une baisse début d'année, vont devoir revoir leurs attentes.",
+   "limites": "Les sources résument la conférence de presse ; les désaccords internes au conseil ne sont connus que par des fuites.",
+   "fiabilite": "tres_solide", "fiabilite_raison": "Décision officielle publiée par l'institution elle-même.",
+   "sources": [{"nom": "Source d'exemple", "url": "https://example.org/bce"}]
+  },
+  {
+   "rubrique": "toi", "theme": "IA",
+   "titre": "Les agents de code tiennent désormais des tâches de plusieurs heures",
+   "flash": "Un nouveau banc d'essai mesure combien de temps un agent d'IA peut travailler seul sur un projet logiciel avant de dérailler. Les meilleurs dépassent quatre heures.",
+   "synthese": "Des chercheurs ont publié un test qui confie à des agents d'IA des tâches de programmation réelles : corriger un bug dans un grand projet, ajouter une fonction, écrire les tests. Ils mesurent la durée de travail qu'un humain aurait mis pour la même tâche, et le taux de réussite de l'agent.\n\nLes meilleurs agents réussissent la moitié des tâches qui prendraient environ quatre heures à un développeur expérimenté. Il y a un an, ce seuil était sous l'heure.\n\nLe chiffre à retenir n'est pas la performance brute mais la tendance : la durée des tâches que les agents savent mener seuls double à peu près tous les sept mois, selon les auteurs.",
+   "pour_toi": "Si tu utilises Claude Code ou un outil semblable, découpe tes demandes en tâches d'une à deux heures avec des critères de réussite clairs, comme des tests à faire passer : c'est là que les agents sont les plus fiables aujourd'hui.",
+   "verdict": "Mérite ton attention : c'est la mesure la plus concrète de ce que les agents savent vraiment faire seuls.",
+   "contexte": "Les bancs d'essai classiques mesurent des réponses à des questions isolées. Depuis 2024, plusieurs équipes cherchent à mesurer l'autonomie dans la durée, plus proche du travail réel.",
+   "acteurs": [{"nom": "L'équipe de recherche", "qui": "Laboratoire indépendant spécialisé dans l'évaluation des modèles. Il n'est pas financé par les entreprises dont il teste les modèles, ce qui renforce sa crédibilité."}],
+   "notions": [
+    {"terme": "Agent d'IA", "definition": "Un programme qui utilise un modèle de langage pour enchaîner des actions seul : lire des fichiers, lancer des commandes, corriger ses erreurs.", "analogie": "C'est comme la différence entre demander son chemin et confier le volant : le chatbot répond, l'agent conduit.", "exemple": "Demander « fais passer ces tests » et laisser l'agent modifier le code jusqu'à ce qu'ils passent."},
+    {"terme": "Banc d'essai", "definition": "Un ensemble fixe de tâches qui permet de comparer les modèles entre eux.", "analogie": "C'est comme un parcours de calisthénie standard : tout le monde fait les mêmes figures, on peut donc comparer.", "exemple": "Les mêmes 200 tâches de programmation données à chaque modèle."}
+   ],
+   "ce_qui_change": "Le progrès est réel et mesuré de façon indépendante. Mais « réussir la moitié du temps » veut aussi dire échouer l'autre moitié : la supervision humaine reste nécessaire.",
+   "implications": "Les outils vont pousser vers des sessions plus longues et autonomes. Savoir bien formuler une tâche et vérifier le résultat devient une compétence centrale.",
+   "limites": "Les tâches viennent de projets open source bien documentés, plus faciles qu'un code d'entreprise désordonné. La tendance sur sept mois repose sur peu de points.",
+   "fiabilite": "solide", "fiabilite_raison": "Méthode publiée et reproductible, mais extrapolation de la tendance encore fragile.",
+   "sources": [{"nom": "Source d'exemple", "url": "https://example.org/agents"}]
+  },
+  {
+   "rubrique": "toi", "theme": "Échecs",
+   "titre": "Jouer aux échecs rapides améliorerait la mémoire de travail des adultes",
+   "flash": "Une étude sur 300 adultes trouve un petit gain de mémoire de travail après trois mois de parties rapides régulières. L'effet reste modeste et à confirmer.",
+   "synthese": "Des chercheurs ont suivi 300 adultes pendant trois mois. Un groupe jouait quatre parties rapides par jour, un autre faisait des mots croisés, un troisième rien de particulier. Le groupe échecs a progressé un peu plus aux tests de mémoire de travail.\n\nL'intérêt de l'étude est sa méthode : les participants ont été répartis au hasard, ce qui manque à la plupart des travaux sur le sujet. Mais l'écart mesuré est faible et ne dit rien des bénéfices hors des tests de laboratoire.",
+   "pour_toi": "Si tu joues déjà, c'est un bonus agréable, pas une raison de changer ton entraînement. Pour progresser aux échecs eux-mêmes, l'analyse de tes parties reste bien plus efficace que le volume.",
+   "verdict": "Intéressant mais pas décisif : un résultat à attendre de voir confirmé.",
+   "contexte": "Les études sur les jeux qui « entraînent le cerveau » ont souvent déçu : on progresse au jeu, rarement ailleurs. C'est ce qu'on appelle le problème du transfert.",
+   "acteurs": [],
+   "notions": [{"terme": "Mémoire de travail", "definition": "La capacité à garder et manipuler quelques informations pendant quelques secondes.", "analogie": "C'est comme le plan de travail d'une cuisine : plus il est grand, plus tu peux préparer de choses en même temps.", "exemple": "Calculer une variante de trois coups de tête sans toucher les pièces."}],
+   "ce_qui_change": "Une étude mieux construite que les précédentes, avec un résultat positif mais faible.",
+   "implications": "D'autres équipes vont tenter de reproduire l'expérience ; c'est seulement là qu'on saura si l'effet tient.",
+   "limites": "Trois mois, c'est court, et les participants savaient dans quel groupe ils étaient. L'effet pourrait venir de la motivation plus que des échecs eux-mêmes.",
+   "fiabilite": "moyenne", "fiabilite_raison": "Méthode correcte mais étude unique et effet de petite taille.",
+   "sources": [{"nom": "Source d'exemple", "url": "https://example.org/echecs"}]
+  },
+  {
+   "rubrique": "horsbulle", "theme": "Biologie",
+   "titre": "Des poulpes observés en train de traverser des phases de sommeil actif",
+   "flash": "Pendant leur sommeil, certains poulpes changent brièvement de couleur et de texture de peau, comme s'ils rejouaient des scènes de leur journée.",
+   "synthese": "Des biologistes ont filmé des poulpes endormis. Toutes les heures environ, l'animal entre dans une phase d'une minute pendant laquelle sa peau s'anime : couleurs, motifs, petites bosses. Ces motifs ressemblent à ceux qu'il affiche éveillé, par exemple pour se camoufler.\n\nCela rappelle le sommeil paradoxal des mammifères, la phase pendant laquelle nous rêvons. Or les poulpes et nous avons évolué séparément depuis plus de 500 millions d'années. Si le résultat se confirme, cela voudrait dire que cette forme de sommeil est apparue au moins deux fois dans l'évolution.",
+   "pour_toi": "Une bonne occasion de te rappeler que le sommeil sert aussi à consolider ce qu'on apprend, chez nous comme chez d'autres espèces : utile à savoir quand tu apprends une langue ou de nouvelles ouvertures.",
+   "verdict": "À lire par curiosité : un bel exemple de la façon dont l'évolution réinvente les mêmes solutions.",
+   "contexte": "On sait depuis les années 2010 que les poulpes ont un cerveau très développé et apprennent vite. La question de leur sommeil est étudiée depuis peu.",
+   "acteurs": [],
+   "notions": [{"terme": "Convergence évolutive", "definition": "Quand des espèces très éloignées développent séparément une même solution.", "analogie": "C'est comme deux inventeurs qui, sans se connaître, inventent la roue chacun de leur côté.", "exemple": "Les ailes des oiseaux et celles des chauves-souris."}],
+   "ce_qui_change": "Une observation nouvelle et filmée. Parler de « rêve » reste une interprétation.",
+   "implications": "Mieux comprendre pourquoi le sommeil existe, une question encore très ouverte en biologie.",
+   "limites": "On ne peut pas savoir ce que vit un poulpe : le lien avec le rêve est une hypothèse.",
+   "fiabilite": "speculative", "fiabilite_raison": "Les observations sont solides, mais leur interprétation reste une hypothèse.",
+   "sources": [{"nom": "Source d'exemple", "url": "https://example.org/poulpes"}]
+  }
+ ],
+ "breves": [
+  {"titre": "Un nouveau record du monde de Rubik's Cube", "texte": "Exemple de brève : deux phrases au maximum pour un événement qui n'a pas sa place parmi les cinq sujets.", "sources": [{"nom": "Source d'exemple", "url": "https://example.org/cube"}]},
+  {"titre": "Un festival de jeux indépendants annonce ses lauréats", "texte": "Autre exemple de brève, pour montrer comment la liste se présente en fin de rapport.", "sources": [{"nom": "Source d'exemple", "url": "https://example.org/jeux"}]}
+ ]
+}

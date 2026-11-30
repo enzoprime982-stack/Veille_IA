@@ -1,0 +1,339 @@
+/* Veille du matin : feuille de style du rapport.
+   Pensée pour un téléphone en premier, lisible en clair comme en sombre. */
+
+:root {
+  --papier: #edf0ee;
+  --surface: #f7f9f8;
+  --encre: #1d2b2f;
+  --encre-douce: #52635f;
+  --trait: #c8d1cd;
+  --monde: #2d4f8e;
+  --toi: #23704f;
+  --horsbulle: #a2621a;
+  --lien: #2d4f8e;
+
+  --texte: "Literata", Georgia, "Times New Roman", serif;
+  --titre: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --mesure: 36rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #172024;
+    --surface: #1e292d;
+    --encre: #dce4e0;
+    --encre-douce: #96a8a3;
+    --trait: #2f3d41;
+    --monde: #93b2ee;
+    --toi: #74c9a0;
+    --horsbulle: #e3a95f;
+    --lien: #a9c2f3;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--encre);
+  font-family: var(--texte);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  font-optical-sizing: auto;
+}
+
+.page {
+  max-width: var(--mesure);
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4rem;
+}
+
+a { color: var(--lien); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--encre);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+p { margin: 0 0 0.9em; }
+
+/* Couleur de rubrique, transmise par une classe sur chaque bloc */
+.r-monde { --rubrique: var(--monde); }
+.r-toi { --rubrique: var(--toi); }
+.r-horsbulle { --rubrique: var(--horsbulle); }
+
+/* ---------- En-tête ---------- */
+
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  font-family: var(--titre);
+  font-size: 0.95rem;
+  color: var(--encre-douce);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--trait);
+}
+.entete strong { color: var(--encre); font-weight: 700; letter-spacing: 0.01em; }
+
+.fil {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin: 1.5rem 0 1.75rem;
+}
+
+/* ---------- Sommaire : l'élément fort de la page ---------- */
+
+.sommaire { list-style: none; margin: 0 0 1rem; padding: 0; }
+
+.sommaire li { margin: 0; padding: 0; }
+
+.sommaire a {
+  display: grid;
+  grid-template-columns: 0.3rem 1fr;
+  column-gap: 0.9rem;
+  padding: 0.85rem 0;
+  color: inherit;
+  text-decoration: none;
+  border-top: 1px solid var(--trait);
+}
+.sommaire li:first-child a { border-top: 0; }
+
+.sommaire .barre {
+  grid-row: 1 / span 3;
+  background: var(--rubrique);
+  border-radius: 1px;
+}
+
+.sommaire .rubrique {
+  font-family: var(--titre);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--rubrique);
+}
+
+.sommaire .t {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 1.6rem;
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  margin: 0.15rem 0 0.35rem;
+}
+
+.sommaire .f {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--encre-douce);
+}
+
+.sommaire a:hover .t { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.12em; }
+
+.duree {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+  margin: 0 0 2.5rem;
+}
+
+/* ---------- Sujets ---------- */
+
+.sujet {
+  border-top: 3px solid var(--rubrique);
+  padding-top: 1.1rem;
+  margin-top: 3rem;
+}
+
+.sujet .rubrique {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--rubrique);
+  margin: 0;
+}
+
+.sujet h2 {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 2.1rem;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  margin: 0.3rem 0 0.6rem;
+  text-wrap: balance;
+}
+
+.source {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+  margin: 0 0 1.25rem;
+}
+.source a { color: var(--encre-douce); }
+
+.flash {
+  font-size: 1.2rem;
+  line-height: 1.48;
+  margin: 0 0 1.25rem;
+}
+
+/* Indice de fiabilité : quatre crans, du plus spéculatif au plus solide */
+.fiabilite {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.75rem;
+  row-gap: 0.2rem;
+  align-items: center;
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+  border-radius: 6px;
+}
+.crans { display: flex; gap: 3px; }
+.crans span {
+  width: 1.15rem; height: 0.45rem;
+  border-radius: 1px;
+  background: var(--trait);
+}
+.crans .plein { background: var(--encre); }
+.fiabilite b { font-weight: 650; }
+.fiabilite .pourquoi-fiab {
+  grid-column: 1 / -1;
+  font-family: var(--texte);
+  color: var(--encre-douce);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.synthese p:first-child::first-line { font-weight: 600; }
+
+.pour-toi {
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--rubrique);
+}
+.pour-toi h3 {
+  font-family: var(--titre);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+.pour-toi p { margin: 0; }
+.pour-toi p + p { margin-top: 0.6em; }
+
+/* ---------- Approfondissements repliables ---------- */
+
+details {
+  border-top: 1px solid var(--trait);
+}
+details:last-of-type { border-bottom: 1px solid var(--trait); }
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  font-family: var(--titre);
+  font-weight: 650;
+  font-size: 1.02rem;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+";
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--rubrique);
+  transition: transform 160ms ease;
+}
+details[open] summary::after { transform: rotate(45deg); }
+
+.pli { padding: 0 0 1.1rem; }
+
+.pli h4 {
+  font-family: var(--titre);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 1.1rem 0 0.3rem;
+}
+.pli h4:first-child { margin-top: 0.2rem; }
+
+.acteurs { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.acteurs li { margin: 0 0 0.7rem; }
+.acteurs b { font-weight: 650; }
+
+.notion { margin: 0 0 1.4rem; }
+.notion:last-child { margin-bottom: 0.2rem; }
+.notion dt {
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.notion dd { margin: 0.2rem 0 0; }
+.analogie {
+  font-style: italic;
+  margin: 0.5rem 0;
+  padding: 0.55rem 0.8rem;
+  background: var(--surface);
+  border-radius: 6px;
+}
+.exemple { color: var(--encre-douce); font-size: 0.97rem; }
+
+/* ---------- Brèves ---------- */
+
+.breves { margin-top: 3.5rem; }
+.breves h2 {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem;
+}
+.breves ul { list-style: none; padding: 0; margin: 0; }
+.breves li { padding: 0.75rem 0; border-top: 1px solid var(--trait); }
+.breves li b { font-family: var(--titre); font-weight: 700; display: block; margin-bottom: 0.15rem; }
+.breves .src { font-family: var(--titre); font-size: 0.85rem; color: var(--encre-douce); }
+
+/* ---------- Pied de page ---------- */
+
+.pied {
+  margin-top: 3.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--trait);
+  font-family: var(--titre);
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.pied p { margin: 0 0 0.4rem; }
+
+@media (min-width: 40rem) {
+  body { font-size: 1.125rem; }
+  .page { padding-top: 3rem; }
+  .sommaire .t { font-size: 1.85rem; }
+  .sujet h2 { font-size: 2.6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  summary::after { transition: none; }
+}
+
+@media print {
+  :root {
+    --papier: #fff; --surface: #f3f5f4; --encre: #111; --encre-douce: #444; --trait: #bbb;
+  }
+  body { font-size: 11pt; }
+  details > .pli { display: block !important; }
+  summary::after { content: ""; }
+  .sujet { break-before: page; margin-top: 0; }
+  a { color: inherit; }
+}

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Veille du dimanche 29 novembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap" rel="stylesheet">
+<style>
+/* Veille du matin : feuille de style du rapport.
+   Pensée pour un téléphone en premier, lisible en clair comme en sombre. */
+
+:root {
+  --papier: #edf0ee;
+  --surface: #f7f9f8;
+  --encre: #1d2b2f;
+  --encre-douce: #52635f;
+  --trait: #c8d1cd;
+  --monde: #2d4f8e;
+  --toi: #23704f;
+  --horsbulle: #a2621a;
+  --lien: #2d4f8e;
+
+  --texte: "Literata", Georgia, "Times New Roman", serif;
+  --titre: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --mesure: 36rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier: #172024;
+    --surface: #1e292d;
+    --encre: #dce4e0;
+    --encre-douce: #96a8a3;
+    --trait: #2f3d41;
+    --monde: #93b2ee;
+    --toi: #74c9a0;
+    --horsbulle: #e3a95f;
+    --lien: #a9c2f3;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--encre);
+  font-family: var(--texte);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  font-optical-sizing: auto;
+}
+
+.page {
+  max-width: var(--mesure);
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 4rem;
+}
+
+a { color: var(--lien); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--encre);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+p { margin: 0 0 0.9em; }
+
+/* Couleur de rubrique, transmise par une classe sur chaque bloc */
+.r-monde { --rubrique: var(--monde); }
+.r-toi { --rubrique: var(--toi); }
+.r-horsbulle { --rubrique: var(--horsbulle); }
+
+/* ---------- En-tête ---------- */
+
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  font-family: var(--titre);
+  font-size: 0.95rem;
+  color: var(--encre-douce);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--trait);
+}
+.entete strong { color: var(--encre); font-weight: 700; letter-spacing: 0.01em; }
+
+.fil {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin: 1.5rem 0 1.75rem;
+}
+
+/* ---------- Sommaire : l'élément fort de la page ---------- */
+
+.sommaire { list-style: none; margin: 0 0 1rem; padding: 0; }
+
+.sommaire li { margin: 0; padding: 0; }
+
+.sommaire a {
+  display: grid;
+  grid-template-columns: 0.3rem 1fr;
+  column-gap: 0.9rem;
+  padding: 0.85rem 0;
+  color: inherit;
+  text-decoration: none;
+  border-top: 1px solid var(--trait);
+}
+.sommaire li:first-child a { border-top: 0; }
+
+.sommaire .barre {
+  grid-row: 1 / span 3;
+  background: var(--rubrique);
+  border-radius: 1px;
+}
+
+.sommaire .rubrique {
+  font-family: var(--titre);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--rubrique);
+}
+
+.sommaire .t {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 1.6rem;
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  margin: 0.15rem 0 0.35rem;
+}
+
+.sommaire .f {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--encre-douce);
+}
+
+.sommaire a:hover .t { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.12em; }
+
+.duree {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+  margin: 0 0 2.5rem;
+}
+
+/* ---------- Sujets ---------- */
+
+.sujet {
+  border-top: 3px solid var(--rubrique);
+  padding-top: 1.1rem;
+  margin-top: 3rem;
+}
+
+.sujet .rubrique {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--rubrique);
+  margin: 0;
+}
+
+.sujet h2 {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 2.1rem;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  margin: 0.3rem 0 0.6rem;
+  text-wrap: balance;
+}
+
+.source {
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+  margin: 0 0 1.25rem;
+}
+.source a { color: var(--encre-douce); }
+
+.flash {
+  font-size: 1.2rem;
+  line-height: 1.48;
+  margin: 0 0 1.25rem;
+}
+
+/* Indice de fiabilité : quatre crans, du plus spéculatif au plus solide */
+.fiabilite {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.75rem;
+  row-gap: 0.2rem;
+  align-items: center;
+  font-family: var(--titre);
+  font-size: 0.9rem;
+  margin: 0 0 1.5rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--surface);
+  border-radius: 6px;
+}
+.crans { display: flex; gap: 3px; }
+.crans span {
+  width: 1.15rem; height: 0.45rem;
+  border-radius: 1px;
+  background: var(--trait);
+}
+.crans .plein { background: var(--encre); }
+.fiabilite b { font-weight: 650; }
+.fiabilite .pourquoi-fiab {
+  grid-column: 1 / -1;
+  font-family: var(--texte);
+  color: var(--encre-douce);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.synthese p:first-child::first-line { font-weight: 600; }
+
+.pour-toi {
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--rubrique);
+}
+.pour-toi h3 {
+  font-family: var(--titre);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+}
+.pour-toi p { margin: 0; }
+.pour-toi p + p { margin-top: 0.6em; }
+
+/* ---------- Approfondissements repliables ---------- */
+
+details {
+  border-top: 1px solid var(--trait);
+}
+details:last-of-type { border-bottom: 1px solid var(--trait); }
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  font-family: var(--titre);
+  font-weight: 650;
+  font-size: 1.02rem;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: "+";
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--rubrique);
+  transition: transform 160ms ease;
+}
+details[open] summary::after { transform: rotate(45deg); }
+
+.pli { padding: 0 0 1.1rem; }
+
+.pli h4 {
+  font-family: var(--titre);
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 1.1rem 0 0.3rem;
+}
+.pli h4:first-child { margin-top: 0.2rem; }
+
+.acteurs { margin: 0.5rem 0 0; padding: 0; list-style: none; }
+.acteurs li { margin: 0 0 0.7rem; }
+.acteurs b { font-weight: 650; }
+
+.notion { margin: 0 0 1.4rem; }
+.notion:last-child { margin-bottom: 0.2rem; }
+.notion dt {
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.notion dd { margin: 0.2rem 0 0; }
+.analogie {
+  font-style: italic;
+  margin: 0.5rem 0;
+  padding: 0.55rem 0.8rem;
+  background: var(--surface);
+  border-radius: 6px;
+}
+.exemple { color: var(--encre-douce); font-size: 0.97rem; }
+
+/* ---------- Brèves ---------- */
+
+.breves { margin-top: 3.5rem; }
+.breves h2 {
+  font-family: var(--titre);
+  font-stretch: 78%;
+  font-weight: 750;
+  font-size: 1.6rem;
+  margin: 0 0 0.5rem;
+}
+.breves ul { list-style: none; padding: 0; margin: 0; }
+.breves li { padding: 0.75rem 0; border-top: 1px solid var(--trait); }
+.breves li b { font-family: var(--titre); font-weight: 700; display: block; margin-bottom: 0.15rem; }
+.breves .src { font-family: var(--titre); font-size: 0.85rem; color: var(--encre-douce); }
+
+/* ---------- Pied de page ---------- */
+
+.pied {
+  margin-top: 3.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--trait);
+  font-family: var(--titre);
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.pied p { margin: 0 0 0.4rem; }
+
+@media (min-width: 40rem) {
+  body { font-size: 1.125rem; }
+  .page { padding-top: 3rem; }
+  .sommaire .t { font-size: 1.85rem; }
+  .sujet h2 { font-size: 2.6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  summary::after { transition: none; }
+}
+
+@media print {
+  :root {
+    --papier: #fff; --surface: #f3f5f4; --encre: #111; --encre-douce: #444; --trait: #bbb;
+  }
+  body { font-size: 11pt; }
+  details > .pli { display: block !important; }
+  summary::after { content: ""; }
+  .sujet { break-before: page; margin-top: 0; }
+  a { color: inherit; }
+}
+
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="entete"><strong>Veille du matin</strong><span>Dimanche 29 novembre 2026</span></header>
+  <p class="fil">Rapport d&#x27;exemple : les sujets ci-dessous sont fictifs et servent seulement à montrer la mise en page. Le vrai rapport contiendra ici deux ou trois phrases qui relient les actualités du jour entre elles.</p>
+  <ol class="sommaire">
+    <li class="r-monde"><a href="#sujet-1">
+      <span class="barre"></span>
+      <span class="rubrique">Monde, commerce</span>
+      <span class="t">Une grève bloque le premier port de conteneurs d&#x27;Asie du Sud-Est</span>
+      <span class="f">Depuis trois jours, 40 000 dockers ont cessé le travail. Des centaines de navires attendent au large et les délais de livraison vers l&#x27;Europe s&#x27;allongent déjà.</span>
+    </a></li>
+    <li class="r-monde"><a href="#sujet-2">
+      <span class="barre"></span>
+      <span class="rubrique">Monde, économie</span>
+      <span class="t">La banque centrale européenne laisse ses taux inchangés</span>
+      <span class="f">La BCE garde son taux directeur au même niveau pour la troisième réunion d&#x27;affilée. Elle juge l&#x27;inflation sous contrôle mais la croissance trop faible pour baisser davantage.</span>
+    </a></li>
+    <li class="r-toi"><a href="#sujet-3">
+      <span class="barre"></span>
+      <span class="rubrique">Pour toi, IA</span>
+      <span class="t">Les agents de code tiennent désormais des tâches de plusieurs heures</span>
+      <span class="f">Un nouveau banc d&#x27;essai mesure combien de temps un agent d&#x27;IA peut travailler seul sur un projet logiciel avant de dérailler. Les meilleurs dépassent quatre heures.</span>
+    </a></li>
+    <li class="r-toi"><a href="#sujet-4">
+      <span class="barre"></span>
+      <span class="rubrique">Pour toi, échecs</span>
+      <span class="t">Jouer aux échecs rapides améliorerait la mémoire de travail des adultes</span>
+      <span class="f">Une étude sur 300 adultes trouve un petit gain de mémoire de travail après trois mois de parties rapides régulières. L&#x27;effet reste modeste et à confirmer.</span>
+    </a></li>
+    <li class="r-horsbulle"><a href="#sujet-5">
+      <span class="barre"></span>
+      <span class="rubrique">Hors de ta bulle, biologie</span>
+      <span class="t">Des poulpes observés en train de traverser des phases de sommeil actif</span>
+      <span class="f">Pendant leur sommeil, certains poulpes changent brièvement de couleur et de texture de peau, comme s&#x27;ils rejouaient des scènes de leur journée.</span>
+    </a></li>
+  </ol>
+  <p class="duree">L'essentiel se lit en 4 minutes. Chaque sujet se déplie si tu veux creuser.</p>
+  
+<article class="sujet r-monde" id="sujet-1">
+  <p class="rubrique">Monde, commerce</p>
+  <h2>Une grève bloque le premier port de conteneurs d&#x27;Asie du Sud-Est</h2>
+  <p class="source">D'après <a href="https://example.org/port">Source d&#x27;exemple</a>, <a href="https://example.org/port-2">Autre source d&#x27;exemple</a>, 1 min de lecture</p>
+  <p class="flash">Depuis trois jours, 40 000 dockers ont cessé le travail. Des centaines de navires attendent au large et les délais de livraison vers l&#x27;Europe s&#x27;allongent déjà.</p>
+  <div class="fiabilite">
+    <div class="crans" aria-hidden="true"><span class="plein"></span><span class="plein"></span><span class="plein"></span><span class=""></span></div>
+    <div>Fiabilité : <b>Solide</b></div>
+    <div class="pourquoi-fiab">Les faits principaux sont rapportés par deux agences de presse, mais les chiffres économiques viennent d&#x27;une seule partie.</div>
+  </div>
+  <div class="synthese"><p>Les dockers réclament une hausse de salaire de 12 % et des garanties face à l&#x27;automatisation des terminaux. La direction du port propose 5 % et refuse de geler les projets de grues pilotées à distance.</p><p>Le blocage compte parce que ce port traite près d&#x27;un conteneur sur dix entre l&#x27;Asie et l&#x27;Europe. Chaque jour d&#x27;arrêt décale des milliers de livraisons, de l&#x27;électronique aux pièces automobiles. Les armateurs déroutent déjà certains navires vers des ports voisins, plus petits et vite saturés.</p><p>Ce qui est nouveau, c&#x27;est l&#x27;enjeu de l&#x27;automatisation : pour la première fois, un syndicat de cette taille en fait la condition principale de la reprise. Les autres grands ports de la région suivent la négociation de près.</p></div>
+  <aside class="pour-toi">
+    <h3>Pour toi</h3>
+    <p>Si tu attends une commande venue d&#x27;Asie, électronique ou matériel FPV par exemple, compte une à trois semaines de retard. À plus long terme, ce conflit montre comment l&#x27;automatisation se négocie concrètement, métier par métier.</p>
+    <p><b>Verdict :</b> Utile à suivre : l&#x27;issue servira de modèle aux autres ports qui s&#x27;automatisent.</p>
+  </aside>
+  <details><summary>Contexte et acteurs</summary><div class="pli"><p>Le port a lancé en 2023 un plan pour automatiser la moitié de ses terminaux d&#x27;ici 2030. Les syndicats avaient accepté une première phase en échange de reconversions, puis dénoncé des suppressions de postes plus rapides que prévu. Les négociations salariales annuelles ont échoué la semaine dernière, ce qui a déclenché l&#x27;arrêt de travail.</p><ul class="acteurs"><li><b>Le syndicat des dockers</b> : Représente la grande majorité des 40 000 dockers. Il a déjà mené une grève courte en 2021 et a intérêt à montrer sa force avant la prochaine phase d&#x27;automatisation.</li><li><b>L&#x27;autorité portuaire</b> : Entreprise publique qui gère le port. Elle met en avant la compétitivité face aux ports voisins, mais ses chiffres sur les créations d&#x27;emplois ne sont pas vérifiés de façon indépendante.</li></ul></div></details><details><summary>Les notions à connaître</summary><div class="pli"><dl><div class="notion"><dt>Terminal automatisé</dt><dd>Zone du port où les grues et les véhicules qui déplacent les conteneurs sont pilotés à distance ou par logiciel.<p class="analogie">C&#x27;est comme un entrepôt Amazon, mais à l&#x27;échelle de boîtes de 30 tonnes : les machines font le trajet, les humains surveillent depuis une salle de contrôle.</p><p class="exemple">Exemple : Rotterdam fonctionne déjà en grande partie ainsi depuis les années 2010.</p></dd></div></dl></div></details><details><summary>Ce qui change vraiment</summary><div class="pli"><h4>Les faits, sans le marketing</h4><p>Le fait établi : le port tourne au ralenti et les files d&#x27;attente de navires s&#x27;allongent. Les estimations de pertes, environ 200 millions par jour, viennent de l&#x27;autorité portuaire elle-même, qui a intérêt à dramatiser pour mettre la pression sur les grévistes.</p><h4>Et ensuite</h4><p>À court terme, des retards et une hausse probable des tarifs de fret. À moyen terme, un accord qui encadre le rythme de l&#x27;automatisation pourrait être copié dans d&#x27;autres ports, en Asie comme en Europe.</p></div></details><details><summary>Limites et angles morts</summary><div class="pli"><p>Les sources ne donnent pas le point de vue des armateurs, ni le nombre exact de postes déjà supprimés. Les chiffres de pertes ne sont pas indépendants.</p></div></details>
+</article>
+<article class="sujet r-monde" id="sujet-2">
+  <p class="rubrique">Monde, économie</p>
+  <h2>La banque centrale européenne laisse ses taux inchangés</h2>
+  <p class="source">D'après <a href="https://example.org/bce">Source d&#x27;exemple</a>, 1 min de lecture</p>
+  <p class="flash">La BCE garde son taux directeur au même niveau pour la troisième réunion d&#x27;affilée. Elle juge l&#x27;inflation sous contrôle mais la croissance trop faible pour baisser davantage.</p>
+  <div class="fiabilite">
+    <div class="crans" aria-hidden="true"><span class="plein"></span><span class="plein"></span><span class="plein"></span><span class="plein"></span></div>
+    <div>Fiabilité : <b>Très solide</b></div>
+    <div class="pourquoi-fiab">Décision officielle publiée par l&#x27;institution elle-même.</div>
+  </div>
+  <div class="synthese"><p>La Banque centrale européenne a choisi de ne rien changer. L&#x27;inflation dans la zone euro tourne autour de l&#x27;objectif de 2 %, ce qui lui permettrait de baisser ses taux, mais plusieurs membres du conseil craignent une reprise des prix de l&#x27;énergie.</p><p>Pour les ménages et les entreprises, cela signifie que le coût des crédits immobiliers et des prêts aux entreprises devrait rester stable dans les prochains mois. La présidente de la BCE a refusé de s&#x27;engager sur la suite.</p></div>
+  <aside class="pour-toi">
+    <h3>Pour toi</h3>
+    <p>Si tu as un projet de crédit ou d&#x27;épargne, les taux ne devraient pas bouger beaucoup d&#x27;ici le printemps. Rien ne presse dans un sens ou dans l&#x27;autre.</p>
+    <p><b>Verdict :</b> À connaître, sans plus : c&#x27;est une décision attendue, sans surprise.</p>
+  </aside>
+  <details><summary>Contexte et acteurs</summary><div class="pli"><p>Après la forte inflation de 2022 et 2023, la BCE avait monté ses taux très vite, puis les avait redescendus progressivement à partir de 2024.</p><ul class="acteurs"><li><b>Banque centrale européenne (BCE)</b> : L&#x27;institution qui fixe le prix de l&#x27;argent pour les pays de la zone euro. Sa mission principale est de garder l&#x27;inflation proche de 2 %.</li></ul></div></details><details><summary>Les notions à connaître</summary><div class="pli"><dl><div class="notion"><dt>Taux directeur</dt><dd>Le taux auquel la BCE prête aux banques. Il influence tous les autres taux d&#x27;intérêt.<p class="analogie">C&#x27;est comme le prix de gros de l&#x27;argent : quand il monte, toutes les banques revendent plus cher à leurs clients.</p><p class="exemple">Exemple : Un taux directeur plus haut rend un crédit immobilier plus coûteux quelques semaines plus tard.</p></dd></div></dl></div></details><details><summary>Ce qui change vraiment</summary><div class="pli"><h4>Les faits, sans le marketing</h4><p>Concrètement, rien ne change aujourd&#x27;hui. Le seul élément nouveau est le ton : la BCE se dit moins sûre de pouvoir baisser ses taux au printemps.</p><h4>Et ensuite</h4><p>Les marchés, qui pariaient sur une baisse début d&#x27;année, vont devoir revoir leurs attentes.</p></div></details><details><summary>Limites et angles morts</summary><div class="pli"><p>Les sources résument la conférence de presse ; les désaccords internes au conseil ne sont connus que par des fuites.</p></div></details>
+</article>
+<article class="sujet r-toi" id="sujet-3">
+  <p class="rubrique">Pour toi, IA</p>
+  <h2>Les agents de code tiennent désormais des tâches de plusieurs heures</h2>
+  <p class="source">D'après <a href="https://example.org/agents">Source d&#x27;exemple</a>, 1 min de lecture</p>
+  <p class="flash">Un nouveau banc d&#x27;essai mesure combien de temps un agent d&#x27;IA peut travailler seul sur un projet logiciel avant de dérailler. Les meilleurs dépassent quatre heures.</p>
+  <div class="fiabilite">
+    <div class="crans" aria-hidden="true"><span class="plein"></span><span class="plein"></span><span class="plein"></span><span class=""></span></div>
+    <div>Fiabilité : <b>Solide</b></div>
+    <div class="pourquoi-fiab">Méthode publiée et reproductible, mais extrapolation de la tendance encore fragile.</div>
+  </div>
+  <div class="synthese"><p>Des chercheurs ont publié un test qui confie à des agents d&#x27;IA des tâches de programmation réelles : corriger un bug dans un grand projet, ajouter une fonction, écrire les tests. Ils mesurent la durée de travail qu&#x27;un humain aurait mis pour la même tâche, et le taux de réussite de l&#x27;agent.</p><p>Les meilleurs agents réussissent la moitié des tâches qui prendraient environ quatre heures à un développeur expérimenté. Il y a un an, ce seuil était sous l&#x27;heure.</p><p>Le chiffre à retenir n&#x27;est pas la performance brute mais la tendance : la durée des tâches que les agents savent mener seuls double à peu près tous les sept mois, selon les auteurs.</p></div>
+  <aside class="pour-toi">
+    <h3>Pour toi</h3>
+    <p>Si tu utilises Claude Code ou un outil semblable, découpe tes demandes en tâches d&#x27;une à deux heures avec des critères de réussite clairs, comme des tests à faire passer : c&#x27;est là que les agents sont les plus fiables aujourd&#x27;hui.</p>
+    <p><b>Verdict :</b> Mérite ton attention : c&#x27;est la mesure la plus concrète de ce que les agents savent vraiment faire seuls.</p>
+  </aside>
+  <details><summary>Contexte et acteurs</summary><div class="pli"><p>Les bancs d&#x27;essai classiques mesurent des réponses à des questions isolées. Depuis 2024, plusieurs équipes cherchent à mesurer l&#x27;autonomie dans la durée, plus proche du travail réel.</p><ul class="acteurs"><li><b>L&#x27;équipe de recherche</b> : Laboratoire indépendant spécialisé dans l&#x27;évaluation des modèles. Il n&#x27;est pas financé par les entreprises dont il teste les modèles, ce qui renforce sa crédibilité.</li></ul></div></details><details><summary>Les notions à connaître</summary><div class="pli"><dl><div class="notion"><dt>Agent d&#x27;IA</dt><dd>Un programme qui utilise un modèle de langage pour enchaîner des actions seul : lire des fichiers, lancer des commandes, corriger ses erreurs.<p class="analogie">C&#x27;est comme la différence entre demander son chemin et confier le volant : le chatbot répond, l&#x27;agent conduit.</p><p class="exemple">Exemple : Demander « fais passer ces tests » et laisser l&#x27;agent modifier le code jusqu&#x27;à ce qu&#x27;ils passent.</p></dd></div><div class="notion"><dt>Banc d&#x27;essai</dt><dd>Un ensemble fixe de tâches qui permet de comparer les modèles entre eux.<p class="analogie">C&#x27;est comme un parcours de calisthénie standard : tout le monde fait les mêmes figures, on peut donc comparer.</p><p class="exemple">Exemple : Les mêmes 200 tâches de programmation données à chaque modèle.</p></dd></div></dl></div></details><details><summary>Ce qui change vraiment</summary><div class="pli"><h4>Les faits, sans le marketing</h4><p>Le progrès est réel et mesuré de façon indépendante. Mais « réussir la moitié du temps » veut aussi dire échouer l&#x27;autre moitié : la supervision humaine reste nécessaire.</p><h4>Et ensuite</h4><p>Les outils vont pousser vers des sessions plus longues et autonomes. Savoir bien formuler une tâche et vérifier le résultat devient une compétence centrale.</p></div></details><details><summary>Limites et angles morts</summary><div class="pli"><p>Les tâches viennent de projets open source bien documentés, plus faciles qu&#x27;un code d&#x27;entreprise désordonné. La tendance sur sept mois repose sur peu de points.</p></div></details>
+</article>
+<article class="sujet r-toi" id="sujet-4">
+  <p class="rubrique">Pour toi, échecs</p>
+  <h2>Jouer aux échecs rapides améliorerait la mémoire de travail des adultes</h2>
+  <p class="source">D'après <a href="https://example.org/echecs">Source d&#x27;exemple</a>, 1 min de lecture</p>
+  <p class="flash">Une étude sur 300 adultes trouve un petit gain de mémoire de travail après trois mois de parties rapides régulières. L&#x27;effet reste modeste et à confirmer.</p>
+  <div class="fiabilite">
+    <div class="crans" aria-hidden="true"><span class="plein"></span><span class="plein"></span><span class=""></span><span class=""></span></div>
+    <div>Fiabilité : <b>Moyenne</b></div>
+    <div class="pourquoi-fiab">Méthode correcte mais étude unique et effet de petite taille.</div>
+  </div>
+  <div class="synthese"><p>Des chercheurs ont suivi 300 adultes pendant trois mois. Un groupe jouait quatre parties rapides par jour, un autre faisait des mots croisés, un troisième rien de particulier. Le groupe échecs a progressé un peu plus aux tests de mémoire de travail.</p><p>L&#x27;intérêt de l&#x27;étude est sa méthode : les participants ont été répartis au hasard, ce qui manque à la plupart des travaux sur le sujet. Mais l&#x27;écart mesuré est faible et ne dit rien des bénéfices hors des tests de laboratoire.</p></div>
+  <aside class="pour-toi">
+    <h3>Pour toi</h3>
+    <p>Si tu joues déjà, c&#x27;est un bonus agréable, pas une raison de changer ton entraînement. Pour progresser aux échecs eux-mêmes, l&#x27;analyse de tes parties reste bien plus efficace que le volume.</p>
+    <p><b>Verdict :</b> Intéressant mais pas décisif : un résultat à attendre de voir confirmé.</p>
+  </aside>
+  <details><summary>Contexte et acteurs</summary><div class="pli"><p>Les études sur les jeux qui « entraînent le cerveau » ont souvent déçu : on progresse au jeu, rarement ailleurs. C&#x27;est ce qu&#x27;on appelle le problème du transfert.</p></div></details><details><summary>Les notions à connaître</summary><div class="pli"><dl><div class="notion"><dt>Mémoire de travail</dt><dd>La capacité à garder et manipuler quelques informations pendant quelques secondes.<p class="analogie">C&#x27;est comme le plan de travail d&#x27;une cuisine : plus il est grand, plus tu peux préparer de choses en même temps.</p><p class="exemple">Exemple : Calculer une variante de trois coups de tête sans toucher les pièces.</p></dd></div></dl></div></details><details><summary>Ce qui change vraiment</summary><div class="pli"><h4>Les faits, sans le marketing</h4><p>Une étude mieux construite que les précédentes, avec un résultat positif mais faible.</p><h4>Et ensuite</h4><p>D&#x27;autres équipes vont tenter de reproduire l&#x27;expérience ; c&#x27;est seulement là qu&#x27;on saura si l&#x27;effet tient.</p></div></details><details><summary>Limites et angles morts</summary><div class="pli"><p>Trois mois, c&#x27;est court, et les participants savaient dans quel groupe ils étaient. L&#x27;effet pourrait venir de la motivation plus que des échecs eux-mêmes.</p></div></details>
+</article>
+<article class="sujet r-horsbulle" id="sujet-5">
+  <p class="rubrique">Hors de ta bulle, biologie</p>
+  <h2>Des poulpes observés en train de traverser des phases de sommeil actif</h2>
+  <p class="source">D'après <a href="https://example.org/poulpes">Source d&#x27;exemple</a>, 1 min de lecture</p>
+  <p class="flash">Pendant leur sommeil, certains poulpes changent brièvement de couleur et de texture de peau, comme s&#x27;ils rejouaient des scènes de leur journée.</p>
+  <div class="fiabilite">
+    <div class="crans" aria-hidden="true"><span class="plein"></span><span class=""></span><span class=""></span><span class=""></span></div>
+    <div>Fiabilité : <b>Spéculative</b></div>
+    <div class="pourquoi-fiab">Les observations sont solides, mais leur interprétation reste une hypothèse.</div>
+  </div>
+  <div class="synthese"><p>Des biologistes ont filmé des poulpes endormis. Toutes les heures environ, l&#x27;animal entre dans une phase d&#x27;une minute pendant laquelle sa peau s&#x27;anime : couleurs, motifs, petites bosses. Ces motifs ressemblent à ceux qu&#x27;il affiche éveillé, par exemple pour se camoufler.</p><p>Cela rappelle le sommeil paradoxal des mammifères, la phase pendant laquelle nous rêvons. Or les poulpes et nous avons évolué séparément depuis plus de 500 millions d&#x27;années. Si le résultat se confirme, cela voudrait dire que cette forme de sommeil est apparue au moins deux fois dans l&#x27;évolution.</p></div>
+  <aside class="pour-toi">
+    <h3>Pour toi</h3>
+    <p>Une bonne occasion de te rappeler que le sommeil sert aussi à consolider ce qu&#x27;on apprend, chez nous comme chez d&#x27;autres espèces : utile à savoir quand tu apprends une langue ou de nouvelles ouvertures.</p>
+    <p><b>Verdict :</b> À lire par curiosité : un bel exemple de la façon dont l&#x27;évolution réinvente les mêmes solutions.</p>
+  </aside>
+  <details><summary>Contexte et acteurs</summary><div class="pli"><p>On sait depuis les années 2010 que les poulpes ont un cerveau très développé et apprennent vite. La question de leur sommeil est étudiée depuis peu.</p></div></details><details><summary>Les notions à connaître</summary><div class="pli"><dl><div class="notion"><dt>Convergence évolutive</dt><dd>Quand des espèces très éloignées développent séparément une même solution.<p class="analogie">C&#x27;est comme deux inventeurs qui, sans se connaître, inventent la roue chacun de leur côté.</p><p class="exemple">Exemple : Les ailes des oiseaux et celles des chauves-souris.</p></dd></div></dl></div></details><details><summary>Ce qui change vraiment</summary><div class="pli"><h4>Les faits, sans le marketing</h4><p>Une observation nouvelle et filmée. Parler de « rêve » reste une interprétation.</p><h4>Et ensuite</h4><p>Mieux comprendre pourquoi le sommeil existe, une question encore très ouverte en biologie.</p></div></details><details><summary>Limites et angles morts</summary><div class="pli"><p>On ne peut pas savoir ce que vit un poulpe : le lien avec le rêve est une hypothèse.</p></div></details>
+</article>
+  <section class="breves"><h2>En bref</h2><ul><li><b>Un nouveau record du monde de Rubik&#x27;s Cube</b>Exemple de brève : deux phrases au maximum pour un événement qui n&#x27;a pas sa place parmi les cinq sujets. <span class="src"><a href="https://example.org/cube">Source d&#x27;exemple</a></span></li><li><b>Un festival de jeux indépendants annonce ses lauréats</b>Autre exemple de brève, pour montrer comment la liste se présente en fin de rapport. <span class="src"><a href="https://example.org/jeux">Source d&#x27;exemple</a></span></li></ul></section>
+  <footer class="pied">
+    <p>214 articles parcourus, 5 retenus. Généré le 29/11/2026 à 22h07.</p>
+    <p>Rédigé par une IA à partir des sources citées : vérifie les détails importants dans les articles d'origine.</p>
+  </footer>
+</main>
+<script>
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll("details").forEach(function (d) { d.open = true; });
+  });
+</script>
+</body>
+</html>
