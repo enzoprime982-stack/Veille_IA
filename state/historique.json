@@ -97,6 +97,49 @@
    "urls": [
     "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "La droite et l'extrême droite consolident leur emprise au pouvoir dans l'Union européenne",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Les États-Unis votent une loi géante pour accélérer l'énergie des data centers d'IA",
+   "urls": [
+    "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Sortie de la version 1.0 de ty, le vérificateur de types ultra-rapide pour Python",
+   "urls": [
+    "https://simonwillison.net/2026/Dec/1/ty/",
+    "https://astral.sh/blog/ty-1.0"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Des composants électroniques miniatures reproduisent l'apprentissage du cerveau humain",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Inspirée de la Seconde Guerre mondiale, une super-glace végétale rivalise avec le béton",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Décès de Warren Buffett",
+   "urls": [
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+   ]
   }
  ]
 }
