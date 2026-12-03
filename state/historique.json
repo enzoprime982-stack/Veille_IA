@@ -140,6 +140,61 @@
    "urls": [
     "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Le pic d'un super El Niño pousse durablement la température au-delà de deux degrés",
+   "urls": [
+    "https://www.lemonde.fr/planete/article/2026/12/03/en-novembre-le-super-el-nino-a-pousse-la-temperature-mondiale-au-dela-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle_6817833_3244.html"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Des frappes russes touchent le quartier des ambassades à Kiev",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
+    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "https://www.rfi.fr/fr/europe/20261203-l-ukraine-lance-plus-de-900-drones-vers-la-russie-au-lendemain-de-frappes-meurtri%C3%A8res"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "La NSA et les géants de la tech lancent une alerte urgente sur la cryptographie",
+   "urls": [
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Sindarov résiste à la pression de Gukesh et conserve son avance aux échecs",
+   "urls": [
+    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
+    "https://lichess.org/@/Lichess/blog/wcc-2026-round-7-gukesh-piles-on-the-pressure-but-sindarov-holds/cbdWSQsd"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Une fleur minuscule vieille de cent millions d'années découverte par hasard",
+   "urls": [
+    "https://www.lemonde.fr/sciences/article/2026/12/03/le-destin-tragique-et-triomphal-d-une-fleur-minuscule-vieille-de-100-millions-d-annees_6817840_1650684.html"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Contrôler un jeu vidéo par la pensée",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titre": "Bilan tragique révisé pour les inondations au Népal",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/03/inondations-dans-l-himalaya-le-nepal-declare-mortes-pres-de-4-000-personnes-portees-disparues_6817832_3210.html",
+    "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+   ]
   }
  ]
 }
