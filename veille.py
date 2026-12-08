@@ -327,6 +327,7 @@ def gemini(prompt: str, etape: str) -> dict:
                     erreurs.append(f"{modele} : réponse inexploitable ({e})")
                     continue
             erreurs.append(f"{modele} : HTTP {code} {str(rep)[:300]}")
+            log(f"    {modele} : HTTP {code} {str(rep)[:200]}")
             if code in (429, 500, 502, 503, 504, 0):
                 time.sleep(15 * essai)
                 continue
@@ -608,11 +609,25 @@ def telegram(methode: str, champs: dict, fichier: tuple[str, bytes] | None = Non
     else:
         req = urllib.request.Request(url, data=json.dumps(champs).encode("utf-8"), method="POST",
                                      headers={"Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            r.read()
-    except urllib.error.HTTPError as err:
-        raise RuntimeError(f"Telegram {methode} : HTTP {err.code} {err.read().decode('utf-8', 'replace')[:300]}")
+    # Une coupure réseau passagère ne doit pas faire échouer la veille : on réessaie quelques fois.
+    derniere = ""
+    for essai in range(1, 5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                r.read()
+            return
+        except urllib.error.HTTPError as err:
+            corps_err = err.read().decode("utf-8", "replace")[:300]
+            derniere = f"HTTP {err.code} {corps_err}"
+            if err.code not in (429, 500, 502, 503, 504):
+                break  # 400, 401, 403… : réessayer ne servirait à rien
+            if err.code == 429:
+                time.sleep(10 * essai)
+        except Exception as err:  # connexion coupée, délai dépassé…
+            derniere = str(err)
+        log(f"  Telegram {methode} : essai {essai} échoué ({derniere[:120]})")
+        time.sleep(5 * essai)
+    raise RuntimeError(f"Telegram {methode} : {derniere}")
 
 
 def envoyer(rapport: dict, page: str, nom_fichier: str, maintenant: dt.datetime) -> None:
