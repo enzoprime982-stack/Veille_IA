@@ -397,6 +397,61 @@
    "urls": [
     "https://www.rfi.fr/fr/france/20261207-consult%C3%A9s-sur-un-projet-de-m%C3%A9ga-incin%C3%A9rateur-les-habitants-de-vitry-sur-seine-rejettent-massivement-son-installation"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "L'extrême droite prend la tête d'un gouvernement régional en Saxe-Anhalt",
+   "urls": [
+    "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
+    "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Inculpation aux États-Unis dans le trafic clandestin de puces IA vers la Chine",
+   "urls": [
+    "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
+    "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
+    "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Anthropic restreint l'usage de Claude face aux risques en cryptographie",
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "https://simonwillison.net/2026/Dec/8/anthropic/"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Aidan Roberts réalise la première ascension d'un bloc coté V18 à Yosemite",
+   "urls": [
+    "https://www.climbing.com/news/aidan-roberts-first-ascent-mistillery-the-nth-degree/"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Des ondes sonores cachées percent le mystère de l'atmosphère solaire",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Attaque houthiste à Riyad",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
+    "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/une-tour-emblematique-de-riyad-touchee-apres-une-frappe-houthie_8320983.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Wembanyama mène les Spurs en finale",
+   "urls": [
+    "https://www.franceinfo.fr/sports/basket/nba/les-san-antonio-spurs-portes-par-un-grand-victor-wembanyama-se-hissent-en-finale-de-la-nba-cup_8321079.html#xtor=RSS-3-[lestitres]"
+   ]
   }
  ]
 }
