@@ -1,59 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-11-30",
-   "titre": "Pedro Sánchez quitte le pouvoir après la victoire de la droite et de l'extrême droite en Espagne",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-pedro-sanchez-l-eternel-combattant-se-retire-de-la-vie-politique_6816670_3210.html",
-    "https://www.lemonde.fr/idees/article/2026/11/30/elections-en-espagne-pedro-sanchez-a-fini-par-sous-estimer-l-impact-moral-et-politique-d-une-certaine-maniere-d-exercer-le-pouvoir_6816677_3232.html",
-    "https://www.courrierinternational.com/article/elections-en-espagne-la-presse-conservatrice-jubile-apres-le-chatiment-brutal-inflige-a-pedro-sanchez_291445"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Arrestation au Liban de Bassam al-Hassan, ancien responsable des armes chimiques syriennes",
-   "urls": [
-    "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Anthropic suspend l'entraînement de son prochain modèle d'IA et réclame des lois strictes",
-   "urls": [
-    "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
-    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Javokhir Sindarov prend deux points d'avance au championnat du monde d'échecs face à Gukesh",
-   "urls": [
-    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-    "https://lichess.org/@/Lichess/blog/wcc-2026-round-5-sindarov-pounces-on-gukeshs-endgame-mistake-for-the-first-win/BScCKCpB"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Découverte d'un organelle inédit en forme de boule de dragon chez un mollusque abyssal",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Nicolas Sarkozy condamné en appel",
-   "urls": [
-    "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-affaire-du-financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-souhaite-se-pourvoir-en-cassation-selon-ses-avocats_6816615_3224.html"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "titre": "Amélioration graphique pour No Man's Sky sur PS5",
-   "urls": [
-    "https://www.numerama.com/pop-culture/2387787-no-mans-sky-va-devenir-beaucoup-plus-beau-sur-ps5-grace-a-une-nouvelle-technologie-de-sony.html"
-   ]
-  },
-  {
    "date": "2026-12-01",
    "titre": "L'alliance de la droite et de l'extrême droite Vox rebat les cartes en Espagne",
    "urls": [
@@ -505,6 +452,54 @@
    "titre": "Biomimétisme : Le scarabée récolteur de brume inspire la science",
    "urls": [
     "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Gadi Eisenkot devient premier ministre d'Israël à la tête d'une coalition hétéroclite",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html",
+    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "https://www.courrierinternational.com/article/israel-gadi-eisenkot-devient-premier-ministre-promet-de-tourner-la-page-netanyahou_294528"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Nvidia annonce qu'il restera propriétaire de ses systèmes cloud pour bloquer la contrebande",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
+    "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Javokhir Sindarov s'empare du titre de champion du monde d'échecs après une âpre défense",
+   "urls": [
+    "https://lichess.org/@/Lichess/blog/wcc-2026-round-13-gm-javokhir-sindarov-is-the-19th-undisputed-world-champion/6L0CDv1W"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Dario Amodei désigné personnalité de l'année par le magazine Time",
+   "urls": [
+    "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
+    "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Une étude révèle que la plupart des pays ignorent l'état de santé réel de leurs écosystèmes",
+   "urls": [
+    "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "titre": "Kingdom Hearts IV se dévoile en trailer",
+   "urls": [
+    "https://www.numerama.com/pop-culture/2394937-kingdom-hearts-iv-le-plus-gros-succes-de-disney-debarque-dans-le-trailer-des-game-awards.html",
+    "https://www.numerama.com/pop-culture/2268985-the-witcher-4-geralt-de-retour-lady-gaga-au-casting-une-bande-annonce-spectaculaire-aux-game-awards.html"
    ]
   }
  ]
