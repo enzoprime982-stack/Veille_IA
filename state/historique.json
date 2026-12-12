@@ -1,51 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-01",
-   "titre": "L'alliance de la droite et de l'extrême droite Vox rebat les cartes en Espagne",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html",
-    "https://www.courrierinternational.com/article/espagne-ce-que-la-defaite-de-pedro-sanchez-change-pour-l-union-europeenne_291433"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Kim Jong-un arrive à Pékin pour réaffirmer son alliance avec la Chine",
-   "urls": [
-    "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
-    "https://www.courrierinternational.com/article/asie-la-visite-de-kim-jong-un-en-chine-reflet-d-un-rapprochement-strategique_291789"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Un cryptographe français tempère les rumeurs sur une percée de l'IA d'Anthropic",
-   "urls": [
-    "https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html",
-    "https://cirg.org/statements/1/"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Javokhir Sindarov accentue son avance au championnat du monde d'échecs",
-   "urls": [
-    "https://lichess.org/@/Lichess/blog/wcc-2026-round-6-sindarov-increases-the-lead-after-a-sharp-exchange-sacrifice/CX4FMi5e"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Une mousse métallique ultra-légère révolutionne l'absorption des chocs automobiles",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261130004225.htm"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "titre": "Des cellules cérébrales vivantes fusionnées à une puce pour booster l'IA",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
-   ]
-  },
-  {
    "date": "2026-12-02",
    "titre": "La droite et l'extrême droite consolident leur emprise au pouvoir dans l'Union européenne",
    "urls": [
@@ -500,6 +455,66 @@
    "urls": [
     "https://www.numerama.com/pop-culture/2394937-kingdom-hearts-iv-le-plus-gros-succes-de-disney-debarque-dans-le-trailer-des-game-awards.html",
     "https://www.numerama.com/pop-culture/2268985-the-witcher-4-geralt-de-retour-lady-gaga-au-casting-une-bande-annonce-spectaculaire-aux-game-awards.html"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Donald Trump annonce une trêve de quelques jours en Ukraine",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Gadi Eisenkot accède au poste de premier ministre en Israël",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html",
+    "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
+    "https://www.courrierinternational.com/article/vu-du-moyen-orient-malgre-l-arrivee-d-eisenkot-israel-risque-de-poursuivre-les-memes-objectifs-chez-ses-voisins_294917"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "OpenAI lance GPT-6.3 Astra avec des performances de pointe",
+   "urls": [
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Discord abandonne Electron pour un client en Rust",
+   "urls": [
+    "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "La pluie d'étoiles filantes des Géminides atteint son pic ce week-end",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Victoire de Boston en NBA Cup face aux Spurs",
+   "urls": [
+    "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Violentes explosions dans une usine en Serbie",
+   "urls": [
+    "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titre": "Attaque ciblée contre une mosquée à Milwaukee",
+   "urls": [
+    "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957"
    ]
   }
  ]
