@@ -1,49 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-02",
-   "titre": "La droite et l'extrême droite consolident leur emprise au pouvoir dans l'Union européenne",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titre": "Les États-Unis votent une loi géante pour accélérer l'énergie des data centers d'IA",
-   "urls": [
-    "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titre": "Sortie de la version 1.0 de ty, le vérificateur de types ultra-rapide pour Python",
-   "urls": [
-    "https://simonwillison.net/2026/Dec/1/ty/",
-    "https://astral.sh/blog/ty-1.0"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titre": "Des composants électroniques miniatures reproduisent l'apprentissage du cerveau humain",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titre": "Inspirée de la Seconde Guerre mondiale, une super-glace végétale rivalise avec le béton",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "titre": "Décès de Warren Buffett",
-   "urls": [
-    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
-   ]
-  },
-  {
    "date": "2026-12-03",
    "titre": "Le pic d'un super El Niño pousse durablement la température au-delà de deux degrés",
    "urls": [
@@ -515,6 +472,52 @@
    "titre": "Attaque ciblée contre une mosquée à Milwaukee",
    "urls": [
     "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Une explosion dans une usine d'explosifs en Serbie fait onze morts et des milliers de déplacés",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
+    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Le Canada et l'Inde signent un accord de libre-échange pour doubler leurs échanges commerciaux",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+    "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-accord-commercial-entre-le-canada-et-l-inde-retour-de-puigdemont-en-espagne-manifestations-en-allemagne-les-informations-de-la-nuit_295089"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Des écrivains s'insurgent contre l'assimilation des contenus générés par IA à des livres",
+   "urls": [
+    "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
+    "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Des chercheurs détournent des agents IA malveillants à l'aide de jeux vidéo",
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Des simulations avancées révèlent que les roches de Vénus pourraient conserver la mémoire d'un passé humide",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titre": "Le spectacle des Géminides illumine la nuit",
+   "urls": [
+    "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html"
    ]
   }
  ]
