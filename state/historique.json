@@ -1,61 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-03",
-   "titre": "Le pic d'un super El Niño pousse durablement la température au-delà de deux degrés",
-   "urls": [
-    "https://www.lemonde.fr/planete/article/2026/12/03/en-novembre-le-super-el-nino-a-pousse-la-temperature-mondiale-au-dela-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle_6817833_3244.html"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Des frappes russes touchent le quartier des ambassades à Kiev",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
-    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-    "https://www.rfi.fr/fr/europe/20261203-l-ukraine-lance-plus-de-900-drones-vers-la-russie-au-lendemain-de-frappes-meurtri%C3%A8res"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "La NSA et les géants de la tech lancent une alerte urgente sur la cryptographie",
-   "urls": [
-    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-    "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Sindarov résiste à la pression de Gukesh et conserve son avance aux échecs",
-   "urls": [
-    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
-    "https://lichess.org/@/Lichess/blog/wcc-2026-round-7-gukesh-piles-on-the-pressure-but-sindarov-holds/cbdWSQsd"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Une fleur minuscule vieille de cent millions d'années découverte par hasard",
-   "urls": [
-    "https://www.lemonde.fr/sciences/article/2026/12/03/le-destin-tragique-et-triomphal-d-une-fleur-minuscule-vieille-de-100-millions-d-annees_6817840_1650684.html"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Contrôler un jeu vidéo par la pensée",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "titre": "Bilan tragique révisé pour les inondations au Népal",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/03/inondations-dans-l-himalaya-le-nepal-declare-mortes-pres-de-4-000-personnes-portees-disparues_6817832_3210.html",
-    "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
    "date": "2026-12-04",
    "titre": "Edmundo Gonzalez Urrutia rentre au Venezuela après deux ans d'exil",
    "urls": [
@@ -518,6 +463,61 @@
    "titre": "Le spectacle des Géminides illumine la nuit",
    "urls": [
     "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Un séisme de magnitude 5,8 fait plus de 60 morts dans le nord-ouest de la Chine",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
+    "https://www.rfi.fr/fr/asie-pacifique/20261214-chine-un-s%C3%A9isme-fait-61-morts-dans-le-nord-ouest-du-pays-annoncent-les-m%C3%A9dias-d-%C3%A9tat",
+    "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Le sommet du G20 s'ouvre en Floride sous la direction de Donald Trump",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
+    "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles",
+    "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "OpenAI lance GPT-6.3 Astra et ses capacités spectaculaires en modélisation 3D",
+   "urls": [
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Le duo Justice a composé plus de musique pour GTA VI que pour tous ses albums",
+   "urls": [
+    "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Découverte d'une paire record de trous noirs supermassifs dans l'univers jeune",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Panne chez Meta",
+   "urls": [
+    "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affectes-par-une-panne_8328318.html#xtor=RSS-3-[lestitres]",
+    "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Explosion en Serbie",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
+    "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]"
    ]
   }
  ]
