@@ -1,52 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-06",
-   "titre": "Londres et la CIA examinent une réponse renforcée face à la Russie",
-   "urls": [
-    "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-royaume-uni-envisage-de-soutenir-l-appel-de-la-pologne-a-abattre-les-missiles-et-drones-russes-au-dessus-de-l-ukraine_6818765_3210.html",
-    "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "titre": "Débuts à haut risque pour l'extrême droite en Saxe-Anhalt",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "titre": "OpenAI et Anthropic alertent sur des failles mathématiques dans le web",
-   "urls": [
-    "https://www.anthropic.com/news/joint-statement-cryptography",
-    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "titre": "Une IA résout l'hypothèse de Riemann et bouleverse les mathématiques",
-   "urls": [
-    "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
-    "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "titre": "Un cadenas de navire du XVIe siècle décrypté par scanner CT",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "titre": "Léon Marchand enchaîne les records aux Mondiaux de Pékin",
-   "urls": [
-    "https://www.courrierinternational.com/article/sport-aux-mondiaux-de-natation-leon-marchand-enchaine-les-records-du-monde-stratospheriques_293044"
-   ]
-  },
-  {
    "date": "2026-12-07",
    "titre": "Gadi Eisenkot forme un gouvernement pour succéder à Benyamin Nétanyahou",
    "urls": [
@@ -520,6 +474,58 @@
    "titre": "L'UE veut encadrer le management par l'IA",
    "urls": [
     "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Accélération diplomatique et vaste échange de prisonniers entre l'Ukraine et la Russie",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+    "https://www.rfi.fr/fr/europe/20261217-je-n-ai-pas-les-mots-en-ukraine-l-%C3%A9motion-des-prisonniers-de-guerre-de-retour-dans-leur-pays"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Une pollution radioactive majeure découverte autour des mines de cobalt en RDC",
+   "urls": [
+    "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+    "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Publication d'une faille zero-day critique dans iOS après cinq mois de silence d'Apple",
+   "urls": [
+    "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
+    "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Un vélo de cross-country audacieux adopte des roues de 32 pouces et une potence traversante",
+   "urls": [
+    "https://www.pinkbike.com/news/kobas-32-xc-bike-features-a-stem-mounted-in-a-unique-location.html?trk=rss"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "IA et imagerie aux rayons X percent les secrets des rouleaux d'Herculaneum",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261214013834.htm"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Des astéroïdes en rotation ultra-rapide",
+   "urls": [
+    "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titre": "Baisse de prix pour la console Playdate",
+   "urls": [
+    "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199"
    ]
   }
  ]
