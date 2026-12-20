@@ -1,61 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-09",
-   "titre": "L'extrême droite prend la tête d'un gouvernement régional en Saxe-Anhalt",
-   "urls": [
-    "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
-    "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Inculpation aux États-Unis dans le trafic clandestin de puces IA vers la Chine",
-   "urls": [
-    "https://www.lemonde.fr/economie/article/2026/12/09/affaire-nvidia-l-inculpation-aux-etats-unis-d-un-chinois-lie-a-megaspeed-precise-les-contours-du-trafic-de-puces-vers-la-chine_6819586_3234.html",
-    "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
-    "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Anthropic restreint l'usage de Claude face aux risques en cryptographie",
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "https://simonwillison.net/2026/Dec/8/anthropic/"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Aidan Roberts réalise la première ascension d'un bloc coté V18 à Yosemite",
-   "urls": [
-    "https://www.climbing.com/news/aidan-roberts-first-ascent-mistillery-the-nth-degree/"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Des ondes sonores cachées percent le mystère de l'atmosphère solaire",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261207182448.htm"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Attaque houthiste à Riyad",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html",
-    "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/une-tour-emblematique-de-riyad-touchee-apres-une-frappe-houthie_8320983.html#xtor=RSS-3-[lestitres]"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "titre": "Wembanyama mène les Spurs en finale",
-   "urls": [
-    "https://www.franceinfo.fr/sports/basket/nba/les-san-antonio-spurs-portes-par-un-grand-victor-wembanyama-se-hissent-en-finale-de-la-nba-cup_8321079.html#xtor=RSS-3-[lestitres]"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "titre": "Gadi Eisenkot présente son gouvernement de rupture devant la Knesset",
    "urls": [
@@ -577,6 +522,54 @@
    "titre": "GTA VI jouable sur Linux",
    "urls": [
     "https://portwatch-vi.xyz/"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "L'Union européenne prépare un protocole d'urgence face aux attaques de drones en mer Noire",
+   "urls": [
+    "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html",
+    "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
+    "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Les renseignements américains attribuent l'explosion de l'usine serbe de TNT au renseignement russe",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Anthropic sème le trouble dans la recherche scientifique entre bridage et appels au boycott",
+   "urls": [
+    "https://twitter.com/mark_k/status/2134189805395120497",
+    "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+    "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Bouygues, Free et Orange signent l'accord final pour racheter et démanteler SFR",
+   "urls": [
+    "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+    "https://www.numerama.com/tech/2404935-rachat-de-sfr-par-bouygues-telecom-free-et-orange-on-sait-enfin-ce-que-vont-devenir-les-8-000-salaries-concernes.html"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Le chant grégorien séduit une nouvelle génération en quête de ressourcement musical",
+   "urls": [
+    "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/20/plus-on-repete-a-cappella-plus-quelque-chose-nous-habite-comment-le-chant-gregorien-est-redevenu-tendance_6823685_6038514.html"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Le Nigeria classé deuxième pays aux conflits les plus meurtriers",
+   "urls": [
+    "https://www.rfi.fr/fr/afrique/20261220-le-nigeria-deuxi%C3%A8me-pays-aux-conflits-les-plus-meurtriers-au-monde-selon-l-ong-acled"
    ]
   }
  ]
