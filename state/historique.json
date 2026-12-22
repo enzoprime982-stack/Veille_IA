@@ -1,54 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-11",
-   "titre": "Gadi Eisenkot devient premier ministre d'Israël à la tête d'une coalition hétéroclite",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html",
-    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "https://www.courrierinternational.com/article/israel-gadi-eisenkot-devient-premier-ministre-promet-de-tourner-la-page-netanyahou_294528"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titre": "Nvidia annonce qu'il restera propriétaire de ses systèmes cloud pour bloquer la contrebande",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
-    "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titre": "Javokhir Sindarov s'empare du titre de champion du monde d'échecs après une âpre défense",
-   "urls": [
-    "https://lichess.org/@/Lichess/blog/wcc-2026-round-13-gm-javokhir-sindarov-is-the-19th-undisputed-world-champion/6L0CDv1W"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titre": "Dario Amodei désigné personnalité de l'année par le magazine Time",
-   "urls": [
-    "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
-    "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titre": "Une étude révèle que la plupart des pays ignorent l'état de santé réel de leurs écosystèmes",
-   "urls": [
-    "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "titre": "Kingdom Hearts IV se dévoile en trailer",
-   "urls": [
-    "https://www.numerama.com/pop-culture/2394937-kingdom-hearts-iv-le-plus-gros-succes-de-disney-debarque-dans-le-trailer-des-game-awards.html",
-    "https://www.numerama.com/pop-culture/2268985-the-witcher-4-geralt-de-retour-lady-gaga-au-casting-une-bande-annonce-spectaculaire-aux-game-awards.html"
-   ]
-  },
-  {
    "date": "2026-12-12",
    "titre": "Donald Trump annonce une trêve de quelques jours en Ukraine",
    "urls": [
@@ -559,6 +511,65 @@
    "titre": "Trois cas de coronavirus MERS détectés en Chine",
    "urls": [
     "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Le Congrès américain adopte de strictes restrictions sur l'exportation de puces d'intelligence artificielle",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Emmanuel Macron appelle au Liban à une mission multinationale après le départ de la Finul",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+    "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+    "https://www.rfi.fr/fr/podcasts/reportage-international/20261221-dans-le-sud-du-liban-la-finul-s-appr%C3%AAte-%C3%A0-se-retirer-malgr%C3%A9-la-poursuite-des-bombardements-isra%C3%A9liens"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6 tout en restreignant la recherche en IA",
+   "urls": [
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "SpaceX réussit le rattrapage historique du propulseur Super Heavy par la tour Mechazilla",
+   "urls": [
+    "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html",
+    "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html",
+    "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "La remise en cause de l'hypothèse du temps exponentiel ébranle l'informatique théorique",
+   "urls": [
+    "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Catherine Pollard pressentie pour diriger l'ONU par intérim",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+    "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titre": "Découverte des tombes d'une épouse de Ramsès II et de son fils à Saqqarah",
+   "urls": [
+    "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]",
+    "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html"
    ]
   }
  ]
