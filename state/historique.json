@@ -1,66 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-12",
-   "titre": "Donald Trump annonce une trêve de quelques jours en Ukraine",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
-    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Gadi Eisenkot accède au poste de premier ministre en Israël",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html",
-    "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
-    "https://www.courrierinternational.com/article/vu-du-moyen-orient-malgre-l-arrivee-d-eisenkot-israel-risque-de-poursuivre-les-memes-objectifs-chez-ses-voisins_294917"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "OpenAI lance GPT-6.3 Astra avec des performances de pointe",
-   "urls": [
-    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Discord abandonne Electron pour un client en Rust",
-   "urls": [
-    "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "La pluie d'étoiles filantes des Géminides atteint son pic ce week-end",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Victoire de Boston en NBA Cup face aux Spurs",
-   "urls": [
-    "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Violentes explosions dans une usine en Serbie",
-   "urls": [
-    "https://www.franceinfo.fr/monde/de-fortes-explosions-dans-une-usine-d-explosifs-en-serbie-font-un-tres-grand-nombre-de-blesses_8326308.html#xtor=RSS-3-[lestitres]"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "titre": "Attaque ciblée contre une mosquée à Milwaukee",
-   "urls": [
-    "https://www.courrierinternational.com/article/islamophobie-etats-unis-une-attaque-ciblee-contre-une-mosquee-fait-un-mort-a-milwaukee_294957"
-   ]
-  },
-  {
    "date": "2026-12-13",
    "titre": "Une explosion dans une usine d'explosifs en Serbie fait onze morts et des milliers de déplacés",
    "urls": [
@@ -570,6 +510,68 @@
    "urls": [
     "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]",
     "https://www.lemonde.fr/sciences/article/2026/12/21/en-egypte-decouverte-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824119_1650684.html"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Les États-Unis adoptent des restrictions massives sur l'exportation de puces d'intelligence artificielle",
+   "urls": [
+    "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+    "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Donald Trump et le premier ministre israélien Gadi Eisenkot se rencontrent en Floride",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+    "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "SpaceX réussit pour la première fois à récupérer les deux étages de sa fusée Starship",
+   "urls": [
+    "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html",
+    "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Mistral lance Mistral Discovery pour démocratiser l'IA de pointe en recherche scientifique",
+   "urls": [
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Des chercheurs développent un ordinateur vivant propulsé par des bactéries",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Disparition de Clint Eastwood",
+   "urls": [
+    "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Première bande-annonce pour le film The Legend of Zelda",
+   "urls": [
+    "https://www.numerama.com/pop-culture/2406467-the-legend-of-zelda-la-premiere-bande-annonce-du-film-est-tombee-et-cest-canon.html"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titre": "Vachier-Lagrave s'impose au Titled Tuesday",
+   "urls": [
+    "https://www.chess.com/news/view/vachier-lagrave-wins-titled-tuesday-december-22-2026"
    ]
   }
  ]
