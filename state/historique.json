@@ -1,52 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-13",
-   "titre": "Une explosion dans une usine d'explosifs en Serbie fait onze morts et des milliers de déplacés",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
-    "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-    "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "titre": "Le Canada et l'Inde signent un accord de libre-échange pour doubler leurs échanges commerciaux",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
-    "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-accord-commercial-entre-le-canada-et-l-inde-retour-de-puigdemont-en-espagne-manifestations-en-allemagne-les-informations-de-la-nuit_295089"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "titre": "Des écrivains s'insurgent contre l'assimilation des contenus générés par IA à des livres",
-   "urls": [
-    "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
-    "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "titre": "Des chercheurs détournent des agents IA malveillants à l'aide de jeux vidéo",
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "titre": "Des simulations avancées révèlent que les roches de Vénus pourraient conserver la mémoire d'un passé humide",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261209060238.htm"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "titre": "Le spectacle des Géminides illumine la nuit",
-   "urls": [
-    "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html"
-   ]
-  },
-  {
    "date": "2026-12-14",
    "titre": "Un séisme de magnitude 5,8 fait plus de 60 morts dans le nord-ouest de la Chine",
    "urls": [
@@ -572,6 +526,63 @@
    "titre": "Vachier-Lagrave s'impose au Titled Tuesday",
    "urls": [
     "https://www.chess.com/news/view/vachier-lagrave-wins-titled-tuesday-december-22-2026"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Début d'une trêve de Noël de quarante-huit heures entre l'Ukraine et la Russie",
+   "urls": [
+    "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-une-premiere-nuit-de-treve-de-noel-saluee-par-donald-trump-comme-une-etape-importante-vers-la-paix_6823647_3210.html",
+    "https://www.courrierinternational.com/article/geopolitique-debut-de-la-treve-de-noel-en-ukraine-apres-24-heures-de-bombardements-russes-intensifs_297729",
+    "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Prolongation de la trêve commerciale et douanière entre les États-Unis et la Chine",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+    "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Anthropic bride les capacités mathématiques de Claude 5.6 pour des raisons de sécurité",
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "https://micjm.com/blog/opus-5.6-most-condescending/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Mise en avant de constructions artisanales audacieuses de cadres de VTT en carbone",
+   "urls": [
+    "https://www.pinkbike.com/news/built-not-bought-the-craziest-homemade-carbon-bikes-you-will-ever-see.html?trk=rss"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Des scientifiques transforment du bois en un supermatériau transparent et résistant",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "SpaceX récupère les deux étages du Starship",
+   "urls": [
+    "https://www.lemonde.fr/sciences/video/2026/12/23/les-images-de-spacex-qui-a-reussi-a-recuperer-les-deux-etages-de-sa-megafusee_6824859_1650684.html",
+    "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titre": "Catherine Pollard secrétaire générale par intérim de l'ONU",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+    "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]"
    ]
   }
  ]
