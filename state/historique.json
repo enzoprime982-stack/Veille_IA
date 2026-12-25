@@ -1,61 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-14",
-   "titre": "Un séisme de magnitude 5,8 fait plus de 60 morts dans le nord-ouest de la Chine",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html",
-    "https://www.rfi.fr/fr/asie-pacifique/20261214-chine-un-s%C3%A9isme-fait-61-morts-dans-le-nord-ouest-du-pays-annoncent-les-m%C3%A9dias-d-%C3%A9tat",
-    "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Le sommet du G20 s'ouvre en Floride sous la direction de Donald Trump",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
-    "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles",
-    "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "OpenAI lance GPT-6.3 Astra et ses capacités spectaculaires en modélisation 3D",
-   "urls": [
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Le duo Justice a composé plus de musique pour GTA VI que pour tous ses albums",
-   "urls": [
-    "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Découverte d'une paire record de trous noirs supermassifs dans l'univers jeune",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Panne chez Meta",
-   "urls": [
-    "https://www.franceinfo.fr/internet/reseaux-sociaux/facebook/instagram-whatsapp-facebook-plusieurs-services-du-groupe-meta-affectes-par-une-panne_8328318.html#xtor=RSS-3-[lestitres]",
-    "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "titre": "Explosion en Serbie",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
-    "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-tout-s-est-mis-a-voler-autour-de-moi-en-serbie-les-habitants-de-baric-sous-le-choc-apres-les-explosions-meurtrieres-dans-une-usine-d-armement_8328243.html#xtor=RSS-3-[lestitres]"
-   ]
-  },
-  {
    "date": "2026-12-15",
    "titre": "Le G20 à Miami expose les divisions occidentales face à Vladimir Poutine",
    "urls": [
@@ -583,6 +528,60 @@
    "urls": [
     "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
     "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Donald Trump valide la loi restreignant l'exportation de puces avancées vers la Chine",
+   "urls": [
+    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "De meurtrières inondations frappent Kinshasa et le Népal",
+   "urls": [
+    "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+    "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Sam Altman réclame une régulation stricte des capacités des intelligences artificielles",
+   "urls": [
+    "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
+    "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Un projet installe macOS et des pilotes graphiques AMD sur une architecture ARM",
+   "urls": [
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Des ossements de wallabies prouvent la navigation hauturière en Indonésie il y a 42 000 ans",
+   "urls": [
+    "https://theconversation.com/wallabies-en-indonesie-pourquoi-des-humains-les-ont-ils-transportes-par-mer-il-y-a-42-000-ans-298758"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Trêve de Noël en Ukraine",
+   "urls": [
+    "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Cyberattaque au ministère de l'Intérieur",
+   "urls": [
+    "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+    "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]"
    ]
   }
  ]
