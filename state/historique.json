@@ -1,61 +1,6 @@
 {
  "envois": [
   {
-   "date": "2026-12-15",
-   "titre": "Le G20 à Miami expose les divisions occidentales face à Vladimir Poutine",
-   "urls": [
-    "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
-    "https://www.courrierinternational.com/article/diplomatie-au-g20-des-festivites-trumpiennes-et-un-donald-trump-a-contre-courant-sur-l-ukraine_295485",
-    "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Gadi Eisenkot forme son gouvernement en Israël et nomme une ambassadrice marocaine",
-   "urls": [
-    "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-comment-l-attaque-du-7-octobre-imprime-sa-marque-au-gouvernement-eisenkot",
-    "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "OpenAI lance Skydive pour piloter l'ordinateur à grande vitesse",
-   "urls": [
-    "https://openai.com/index/meet-skydive/",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Meta AI présente un modèle universel de décodage cérébral en vidéo",
-   "urls": [
-    "https://www.lemonde.fr/sciences/article/2026/12/15/lire-dans-le-cerveau-ce-que-nous-voyons-et-le-retranscrire-en-video-l-avancee-fulgurante-de-meta-vers-un-modele-d-ia-universel-en-neurosciences_6821777_1650684.html",
-    "https://www.lemonde.fr/sciences/article/2026/12/15/jean-remi-king-chercheur-cnrs-chez-meta-ai-notre-modele-de-cerveau-offre-une-voie-pour-unifier-les-neurosciences_6821769_1650684.html"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Découverte en Californie d'une amibe thermophile résistante aux extrêmes",
-   "urls": [
-    "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Nouveaux billets en euros",
-   "urls": [
-    "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
-    "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "titre": "Disparition du cacique Raoni",
-   "urls": [
-    "https://www.courrierinternational.com/article/bresil-mort-de-raoni-celebre-cacique-defenseur-des-peuples-d-amazonie_295452"
-   ]
-  },
-  {
    "date": "2026-12-16",
    "titre": "L'Inde et l'Union européenne signent un accord de libre-échange historique",
    "urls": [
@@ -582,6 +527,61 @@
    "urls": [
     "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
     "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Un missile de croisière russe abattu dans le ciel finlandais",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+    "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-[lestitres]",
+    "https://www.courrierinternational.com/article/geopolitique-un-engin-volant-abattu-le-23-decembre-en-finlande-etait-tres-probablement-un-missile-russe_297993"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "La Chine menace de représailles face aux restrictions américaines sur les puces",
+   "urls": [
+    "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Les retours d'internes pointent la surconformité de Claude Opus 5.6",
+   "urls": [
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Le gadget R1 de Rabbit adopte un système d'exploitation orienté agents",
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Des milliers de baleines investissent l'est du Groenland en raison du réchauffement",
+   "urls": [
+    "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Inondations meurtrières à Kinshasa",
+   "urls": [
+    "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Interdiction des lunettes Meta aux Pays-Bas",
+   "urls": [
+    "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+    "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]"
    ]
   }
  ]
